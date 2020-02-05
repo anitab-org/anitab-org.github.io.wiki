@@ -1,10 +1,10 @@
-Systers, along with other sub-groups, have several channels where information is disseminated. A portal for Systers and sub-groups to share information to perspective communities, lists events and by geography. Before rebranding and new website, AnitaB.org had a section/pages for Systers and each subgroup (Latinas, LGBT, Black Women in Computing, TurkishWiC and ArabWiC). This allowed for subgroup members to find information specific to their groups. See screen shots below.
+Systers, along with other sub-groups, have several channels where information is disseminated. A portal for Systers and sub-groups to share information to prospective communities, lists events and by geography. Before rebranding and new website, AnitaB.org had a section/pages for Systers and each subgroup (Latinas, LGBT, Black Women in Computing, TurkishWiC and ArabWiC). This allowed for subgroup members to find information specific to their groups. See screenshots below.
 
 [Screen shots of community pages on old website](http://wiki.systers.org/open-source/doku.php/portal).
 
 ## Important links
 * [Systers Portal Website](http://ec2-54-215-223-241.us-west-1.compute.amazonaws.com/)
-* [Systers Portal GitHub repo](https://github.com/systers/portal)
+* [Systers Portal GitHub repo](https://github.com/anitab-org/portal)
 * [Systers Portal Documentation](http://systers-portal.readthedocs.org/en/develop/)
 
 ## Application advice

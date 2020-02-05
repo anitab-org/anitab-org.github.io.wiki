@@ -6,9 +6,8 @@ Preadolescent girls need better options for reproductive health and self-esteem 
 
 
 ## Repo
-[PowerUp- iOS](https://github.com/systers/PowerUp)
-
-[PowerUp- Android](https://github.com/systers/powerup-android)
+- [PowerUp - iOS](https://github.com/systers/PowerUp-ios)
+- [PowerUp - Android](https://github.com/systers/powerup-android)
 
 
 ## Development Environment

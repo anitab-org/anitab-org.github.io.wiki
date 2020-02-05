@@ -30,7 +30,7 @@ Volunteer Management System (VMS) will manage volunteer contact information, tra
 | Check-in Hours | Move the "check-in" hours down a level. It should not be on the top level of navigation. |
 | "My Events" | Needs to be changed to "Upcoming Events" instead. Include a toggle button to show the events the user has signed up for. | 
 
-* Issues tagged as needed [enhancements](https://github.com/systers/vms/issues?q=is%3Aissue+is%3Aopen+label%3A%22Type%3A+Enhancement%22).
+* Feel free to brainstorm any additional ideas from our [enhancements](https://github.com/systers/vms/issues?q=is%3Aissue+is%3Aopen+label%3A%22Type%3A+Enhancement%22).
 * We would be happy to have your suggestions to enhance VMS.
 
 ## Development Environment

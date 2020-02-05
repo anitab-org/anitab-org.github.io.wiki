@@ -26,7 +26,7 @@ If you want to become a GSoC student, do the following:
 * Issues tagged as [enhancements](https://github.com/systers/portal/issues?q=is%3Aissue+is%3Aopen+label%3A%22Type%3A+Enhancement%22)
 * We would be happy to have your suggestions to enhance Systers Portal
 
-## Communicate with Us on Slack!
+## Communicate with Us on Zulip!
 
 If you have an idea of how to improve Systers Portal, drop us a message in the [#portal stream](https://anitab-org.zulipchat.com/#narrow/stream/222540-portal) to discuss it :)
 

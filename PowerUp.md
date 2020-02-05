@@ -38,6 +38,6 @@ Preadolescent girls need better options for reproductive health and self-esteem 
   * Add family members
   * Choose family members
 
-## Communicate with Us on Slack!
+## Communicate with Us on Zulip!
 
 If you have an idea of how to improve PowerUp, drop us a message on the [#powerup stream](https://systers-opensource.slack.com/messages/C0C9VK8UE/) to discuss it :)

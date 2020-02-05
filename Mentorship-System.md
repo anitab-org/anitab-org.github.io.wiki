@@ -5,9 +5,8 @@ Mentorship System is an application that matches women in tech to mentor each ot
 Build the application or download the latest release apk file.
 
 ## Repo
-[Mentorship Backend](https://github.com/anitab-org/mentorship-backend)
-
-[Mentorship Android](https://github.com/anitab-org/mentorship-android)
+- [Mentorship Backend](https://github.com/anitab-org/mentorship-backend)
+- [Mentorship Android](https://github.com/anitab-org/mentorship-android)
 
 ## Project ideas
 ### Backend + Frontend (full features)

@@ -26,7 +26,7 @@ Systers, along with other sub-groups, have several channels where information is
 | Subscribe Feature | For users to be notified about events. | 
 | Recommendations | Adding meetup recommendations based on members' interaction with the platform. Can implemented with machine learning to analyze the user's comments. | 
 
-* Issues tagged as [enhancements](https://github.com/systers/portal/issues?q=is%3Aissue+is%3Aopen+label%3A%22Type%3A+Enhancement%22)
+* Feel free to brainstorm any additional ideas from our [enhancements](https://github.com/systers/portal/issues?q=is%3Aissue+is%3Aopen+label%3A%22Type%3A+Enhancement%22)
 * We would be happy to have your suggestions to enhance Systers Portal.
 
 ## Development Environment

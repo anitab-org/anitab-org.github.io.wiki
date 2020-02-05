@@ -46,6 +46,12 @@ Build the application or download the latest release apk file.
 | Add icons for users’ social media | If the user has a linkedin link, show off the icon with the username and forward the current user to it profile on the browser. | | 
 | Audit and Improve UX/UI | | |
 
+### New projects
+| Idea      | Description | 
+| --------- | --------------------- | 
+| Build a mobile App with a hybrid framework | Use a framework like flutter to build a version of this app, to embrace both Android and iOS platforms | 
+| Web platform | Build a web version of the app. Or integrate this with an existing one, e.g.: VMS | 
+
 
 ## Development Environment
 ### Android Development Environment

@@ -46,6 +46,6 @@ If you want to become a GSoC student, do the following:
   * Your Idea here
 * Issues tagged as needed [enhancements](https://github.com/systers/vms/issues?q=is%3Aissue+is%3Aopen+label%3A%22Type%3A+Enhancement%22).
 
-## Communicate with Us on Slack!
+## Communicate with Us on Zulip!
 
 If you have an idea of how to improve VMS, drop us a message in the [#vms stream](https://anitab-org.zulipchat.com/#narrow/stream/222539-vms) to discuss it :)

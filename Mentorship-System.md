@@ -1,4 +1,7 @@
-## About
+## Origin
+Mentorship System was founded by Isabel Costa as an original project for Systers Open Source for a project submitted to Google Summer of Code 2018.
+
+## Project Summary
 Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time. There is a backend written with Python and an Android application of this system written in Kotlin.
 
 ## Status
@@ -6,7 +9,7 @@ Build the application or download the latest release [apk](https://github.com/an
 
 Backend API is available at http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/.
 
-## Repo
+## Repo Links
 - [Mentorship Backend](https://github.com/anitab-org/mentorship-backend)
 - [Mentorship Android](https://github.com/anitab-org/mentorship-android)
 
@@ -47,25 +50,20 @@ Backend API is available at http://systers-mentorship-dev.eu-central-1.elasticbe
 | Audit and Improve UX/UI | | |
 | Offline support | | 
 
-### New projects
+### New Projects
 | Idea      | Description | 
 | --------- | --------------------- | 
 | Build a mobile App with a hybrid framework | Use a framework like flutter to build a version of this app, to embrace both Android and iOS platforms | 
 | Web platform | Build a web version of the app. Or integrate this with an existing one, e.g.: VMS | 
 
-
 ## Development Environment
-### Android Development Environment
-
-* Language: Kotlin 
+**Android Development Environment**
+* Technologies Used: Kotlin 
 * Difficulty: Novice to Intermediate
 
-### Web Development Environment
-
-* Language: HTML, CSS, Python
+**Web Development Environment**
+* Technologies Used: HTML, CSS, Python
 * Difficulty: Novice to Intermediate
-
 
 ## Communicate with Us on Zulip!
-
 If you have an idea of how to improve Mentorship System, drop us a message on the [#mentorship-system stream](https://anitab-org.zulipchat.com/#narrow/stream/222534-mentorship-system) to discuss it :)

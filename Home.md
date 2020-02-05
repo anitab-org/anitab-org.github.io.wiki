@@ -21,4 +21,4 @@ In order to engage with the community, you can sign up on [AnitaB.org Open Sourc
 ## Code of Conduct
 A primary goal of AnitaB.org Open Source is to be inclusive to the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
 
-See the full [Code of Conduct](https://github.com/anitab-org/anitab-org.github.io/blob/master/code_of_conduct.md) and the [Reporting Guidelines](https://github.com/systers/anitab-org.github.io/blob/master/reporting_guidelines.md).
+See the full [Code of Conduct](https://github.com/anitab-org/anitab-org.github.io/blob/master/code_of_conduct.md) and the [Reporting Guidelines](https://github.com/anitab-org/anitab-org.github.io/blob/master/reporting_guidelines.md).

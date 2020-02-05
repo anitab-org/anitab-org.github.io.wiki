@@ -23,7 +23,6 @@ Build the application or download the latest release apk file.
 | Option to share more of less details depending on members | A user can share certain details of the profile only with current/past mentors/mentees, such as contact email?! |
 | Differentiate mentor’s feedback on tasks | Have a special mark from mentor, like a reaction or seal of approval |
 | Notifications | Push Notifications; Email and in-app notifications; Notifications about new mentorship requests or acceptances, new items added to the list of resources, new achievements |
-| Offline support | | 
 
 ### Backend Only
 | Idea      | Description | Difficulty | 
@@ -44,6 +43,7 @@ Build the application or download the latest release apk file.
 | Run tests on build and PRs | | |
 | Add icons for users’ social media | If the user has a linkedin link, show off the icon with the username and forward the current user to it profile on the browser. | | 
 | Audit and Improve UX/UI | | |
+| Offline support | | 
 
 ### New projects
 | Idea      | Description | 

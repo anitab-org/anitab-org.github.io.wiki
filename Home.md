@@ -1,10 +1,7 @@
-## About
+## Mission
 At AnitaB.org, we envision a future where the people who imagine and build technology mirror the people and societies for whom they build it. We connect, inspire, and guide women in computing, and organizations that view technology innovation as a strategic imperative.
 
 Our social enterprise supports women in technical fields, as well as the organizations that employ them and the academic institutions training the next generation. A full roster of programs help women grow, learn, and develop their highest potential.
-
-## Mission
-Learn more about the work we’re doing to help women in tech succeed.
 
 ## Impact
 AnitaB.org helps women make significant contributions to technical fields. Our programs and awards highlight the accomplishments of women technologists, while our events and communities enable women to establish their peer networks.

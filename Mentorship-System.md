@@ -1,13 +1,16 @@
 ## Origin
-Mentorship System was founded by Isabel Costa as an original project for Systers Open Source for a project submitted to Google Summer of Code 2018.
+
+Mentorship System was founded by Isabel Costa as an original project for Systers Open Source for a project submitted to [Google Summer of Code 2018](https://summerofcode.withgoogle.com/archive/2018/projects/6592097335377920/).
 
 ## Project Summary
+
 Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time. There is a backend written with Python and an Android application of this system written in Kotlin.
 
 ## Status
-Build the application or download the latest release [apk](https://github.com/anitab-org/mentorship-android/raw/apk/app-debug.apk) file.
 
-Backend API is available at http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/.
+- Build the Android application or download the latest release [apk](https://github.com/anitab-org/mentorship-android/raw/apk/app-debug.apk) file.
+
+- Backend API is available at http://systers-mentorship-dev.eu-central-1.elasticbeanstalk.com/.
 
 ## Repo Links
 - [Mentorship Backend](https://github.com/anitab-org/mentorship-backend)

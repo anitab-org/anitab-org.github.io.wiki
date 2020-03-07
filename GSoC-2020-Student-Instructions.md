@@ -1,5 +1,5 @@
 # To work with us this summer, 
-1. Please join us on [AnitaB-org Opensource Zulip](http://anitab-org.zulipchat.com/).
+1. Please join us on [AnitaB.org Open Source Zulip](http://anitab-org.zulipchat.com/).
 1. Introduce yourself in #newcomers' [introductions](https://anitab-org.zulipchat.com/#narrow/stream/223071-newcomers/topic/introductions) thread.  
 1. Add "GSoC20 Aspirant" to your Zulip display name if you are planning to apply for GSoC 2020.
 1. Fill out the [AnitaB.org GSoC20 Student Application (Part 1 of 2)](https://forms.gle/TPZZh3tXWNmbupTQ6). 

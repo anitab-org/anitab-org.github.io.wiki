@@ -56,7 +56,7 @@ Mentorship System is an application that matches women in tech to mentor each ot
 ### New Projects
 | Idea      | Description | 
 | --------- | --------------------- | 
-| Build a mobile App with a hybrid framework | Use a framework like flutter to build a version of this app, to embrace both Android and iOS platforms | 
+| Build a mobile App with a hybrid framework | Use a framework like flutter, react, or xamarin, etc. to build a version of this app, to embrace both Android and iOS platforms | 
 | Web platform | Build a web version of the app. Or integrate this with an existing one, e.g.: VMS | 
 
 ## Development Environment

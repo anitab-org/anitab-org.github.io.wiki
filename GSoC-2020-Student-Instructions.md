@@ -14,6 +14,8 @@
 1. Create a copy of our proposal template, [AnitaB.org GSoC20 Student Application (Part 2 of 2)](https://docs.google.com/document/d/1U6sd-bMYxMySVXDrAMksIuhpIWoDRTm_VcjAIXboCDA/edit?usp=sharing), on your Google Drive and edit the doc to your project idea.
    * **Note: This finished template will be uploaded to *[this](https://summerofcode.withgoogle.com/)* website once applications open on March 16.** 
    * We only accept 1 proposal per 1 project. If you are interested in multiple projects, this proposal will be uploaded multiple times for each project you are interested in.
+1. 👉 **Submit your proposal on [Google Summer of Code platform](https://summerofcode.withgoogle.com/).** 👈 
+    * ⚠️ **Avoid sharing your proposal link on Zulip** you could be sharing your private information and this can also [increase cases of plagiarism](https://anitab-org.zulipchat.com/#narrow/stream/224798-gsoc/topic/Mentorship.20System.20-.20Lorrany.20Azevedo/near/191057502) that makes it harder for admins to spot it.
 
 # Successful Students:
 * Read the [Tips/Resources](https://anitab-org.zulipchat.com/#narrow/stream/224798-gsoc/topic/Tips.2FResources/near/189399306) posts to increase your chances of creating a successful proposal.

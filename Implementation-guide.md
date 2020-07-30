@@ -9,3 +9,21 @@ In building our frontend we use **React Native**, so we could reuse components t
 ## Reusable components:
 
 To keep consistency we reuse components whenever we can. Below we have list of components you can reuse and properties which needs to be provided.
+
+### SectionHeader
+Whenever you need to use Section header it is crucial to use the same component.
+
+**Example of usage:**
+
+```
+<SectionHeader title="Partners" />
+```
+
+### SectionSubheader
+Whenever you need to use Section subheader it is crucial to use the same component.
+
+**Example of usage:**
+
+```
+<SectionSubheader title={header} />
+```

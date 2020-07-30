@@ -1,0 +1,11 @@
+# Important informations:
+
+Before you start your implementation please read this guide. This will make sure we keep our coding standards and consistency across whole application.
+
+## Technical stack:
+
+In building our frontend we use **React Native**, so we could reuse components to build a native app.
+
+## Reusable components:
+
+To keep consistency we reuse components whenever we can. Below we have list of components you can reuse and properties which needs to be provided.

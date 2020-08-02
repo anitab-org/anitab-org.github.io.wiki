@@ -19,12 +19,12 @@ Here's a quick guide to our progress:
 
 *Page* | *Design* | *Content* | *Coding* | *Testing* | *Release*
 --- | --- | --- | --- | --- | --- |
-Home | In Progress | Completed ✔️| In Progress | TODO | TODO
-Events |  Completed ✔️ | Completed ✔️| In Progress | TODO | TODO
-About Us | Completed ✔️ | In Progress | In Progress | TODO | TODO
-Projects | Completed ✔️ | In Progress | In Progress | TODO | TODO
-Programs | Completed ✔️| In Progress | In Progress | TODO | TODO
-Contribute | Completed ✔️| In Progress | In Progress | TODO | TODO
+Home | In Progress | Completed ✔️| 0/1 done | TODO | TODO
+Events |  Completed ✔️ | Completed ✔️| 1/4 done | TODO | TODO
+About Us | Completed ✔️ | 1/1 Under Review | 1/2 done | TODO | TODO
+Projects | Completed ✔️ | 3/3 Under Review | 1/3 done| TODO | TODO
+Programs | Completed ✔️| 1/1 Under Review | 0/1 done | TODO | TODO
+Contribute | Completed ✔️| 1/1 Under Review | 3/3 Under Review | TODO | TODO
 
 For complete details have a look at [Product Roadmap Documentation](https://docs.google.com/document/d/1en5Ibnw8HT1BHMKgOhFLyXeP6hAQ2FNFptpMjldOXVE/edit) 
 

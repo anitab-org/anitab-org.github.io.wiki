@@ -3,8 +3,9 @@
 * [Home](Home)
 * [Implementation Guide](https://github.com/anitab-org/anitab-org.github.io/wiki/Implementation-guide)
 * [Product Roadmap](https://github.com/anitab-org/anitab-org.github.io/wiki/Product-Roadmap)
-* [Commit Message Style Guide](https://github.com/anitab-org/anitab-org.github.io/wiki/Commit-Message-Style-Guide)
-* [Maintainer Guidelines](https://github.com/anitab-org/anitab-org.github.io/wiki/Maintainer-Guidelines)
+* [How To Contribute](https://github.com/anitab-org/anitab-org.github.io/wiki/How-to-Contribute)
+  * [Commit Message Style Guide](https://github.com/anitab-org/anitab-org.github.io/wiki/Commit-Message-Style-Guide)
+  * [Maintainer Guidelines](https://github.com/anitab-org/anitab-org.github.io/wiki/Maintainer-Guidelines)
 * [Testing]
   * [Latests develop branch](https://github.com/anitab-org/anitab-org.github.io/wiki/Testing-version-for-current-develop-branch)
 * **GSoC 2020**

@@ -27,3 +27,9 @@ Whenever you need to use Section subheader it is crucial to use the same compone
 ```
 <SectionSubheader title={header} />
 ```
+
+We follow the concept of reusable components so each header, subheader, body, horizontal line, etc. is a reusable component, so to fix or restyle one component it can be easily possible across all screens.
+
+
+![Component blocks](https://drive.google.com/uc?export=view&id=1zuokshoWeFmOJiYb07TCOR5ywiNS22RJ)
+

@@ -34,3 +34,17 @@ We follow the concept of reusable components so each header, subheader, body, ho
 ![Component blocks](https://drive.google.com/uc?export=view&id=1zuokshoWeFmOJiYb07TCOR5ywiNS22RJ)
 
 Each section should be reusable component, so to move sections between screens is easy to achieve.
+
+### Styles
+
+For styles we use following pattern:
+```
+import { View, StyleSheet } from 'react-native';
+
+const styles = StyleSheet.create({
+  container: {
+    width: '100%',
+    alignItems: 'left',
+  },
+});
+```

@@ -7,6 +7,7 @@
 * [How To Contribute](https://github.com/anitab-org/anitab-org.github.io/wiki/How-to-Contribute)
   * [Commit Message Style Guide](https://github.com/anitab-org/anitab-org.github.io/wiki/Commit-Message-Style-Guide)
   * [Maintainer Guidelines](https://github.com/anitab-org/anitab-org.github.io/wiki/Maintainer-Guidelines)
+  * [Prepare testing GitHub Pages](https://github.com/anitab-org/anitab-org.github.io/wiki/Prepare-testing-GitHub-Pages-for-your-PR)
 * [Testing]
   * [Latests develop branch](https://github.com/anitab-org/anitab-org.github.io/wiki/Testing-version-for-current-develop-branch)
 * **GSoC 2020**

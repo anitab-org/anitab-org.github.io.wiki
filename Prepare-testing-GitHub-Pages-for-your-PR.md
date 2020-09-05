@@ -1,6 +1,4 @@
-# Prepare testing GitHub Pages for your PR
-
-To prepare testing environment from your fork for your PR you need to:
+### To prepare testing environment from your fork for your PR you need to:
 1. Make sure you have committed and pushed all necessary changes to your working repository.
 2. In your local root folder run command `yarn build`.
 3. Copy `build` folder outside of your GitHub repository folder.

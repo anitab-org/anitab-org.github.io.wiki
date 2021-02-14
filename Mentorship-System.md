@@ -2,6 +2,8 @@
 
 Mentorship System was founded by Isabel Costa as an original project for Systers Open Source for a project submitted to [Google Summer of Code 2018](https://summerofcode.withgoogle.com/archive/2018/projects/6592097335377920/).
 
+**TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO**
+
 ## Project Summary
 
 Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time. There is a backend written with Python and an Android application of this system written in Kotlin.
@@ -17,7 +19,9 @@ Mentorship System is an application that matches women in tech to mentor each ot
 - [Mentorship Android](https://github.com/anitab-org/mentorship-android)
 
 ## Project ideas
+
 ### Backend + Frontend (full features)
+
 | Idea      | Description | 
 | --------- | --------------------- | 
 | Report violations    | Report Member violations of Code of Conduct | 
@@ -30,14 +34,17 @@ Mentorship System is an application that matches women in tech to mentor each ot
 | Mentor and Mentee recommendation | Users can be recommended to each other according to their interests, skills, availability to mentor and be mentored |
 | Option to share more of less details depending on members | A user can share certain details of the profile only with current/past mentors/mentees, such as contact email?! |
 | Differentiate mentor’s feedback on tasks | Have a special mark from mentor, like a reaction or seal of approval |
-| Notifications | Push Notifications; Email and in-app notifications; Notifications about new mentorship requests or acceptances, new items added to the list of resources, new achievements |
+| Notifications | Define settings configuration for types and frequency of notifications the user receives / Different types of notifications: Push Notifications; Email and in-app notifications screen; |
 
 ### Backend Only
+
 | Idea      | Description | Difficulty | 
-| --------- | --------------------- | --------- |
+| --------- | ----------- | --------- |
 | Show if user is currently on a relation | Show on /users API if a user is currently unavailable due to being in a current relation (instead of just showing the availability) | Easy | 
-| Improve/Add docstrings | | Easy |
-| Improve/Add tests | | | 
+| Typehints | Add typehints to all of the functions including defining specific classes of types when necessary | Easy |
+| Define tuple type response | Refactor functions status and message response, to avoid handling these using index on tuple and improve readability | Easy |
+| OAuth | Complete OAuth login feature | Medium |
+| --- | --- | --- |
 
 
 ### Frontend Only
@@ -53,13 +60,8 @@ Mentorship System is an application that matches women in tech to mentor each ot
 | Audit and Improve UX/UI | | |
 | Offline support | | 
 
-### New Projects
-| Idea      | Description | 
-| --------- | --------------------- | 
-| Build a mobile App with a hybrid framework | Use a framework like flutter, react, or xamarin, etc. to build a version of this app, to embrace both Android and iOS platforms | 
-| Web platform | Build a web version of the app. Or integrate this with an existing one, e.g.: VMS | 
-
 ## Development Environment
+
 **Android Development Environment**
 * Technologies Used: Kotlin 
 * Difficulty: Novice to Intermediate
@@ -69,4 +71,5 @@ Mentorship System is an application that matches women in tech to mentor each ot
 * Difficulty: Novice to Intermediate
 
 ## Communicate with Us on Zulip!
+
 If you have an idea of how to improve Mentorship System, drop us a message on the [#mentorship-system stream](https://anitab-org.zulipchat.com/#narrow/stream/222534-mentorship-system) to discuss it :)

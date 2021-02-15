@@ -1,6 +1,6 @@
 ## Origin
 
-**STEM diverse TV** was founded by Anna Bauza and supported by Applicaster mobile and TV app builder platform.
+**STEM diverse TV** was founded by [Anna Bauza](https://github.com/annabauza) and supported by [Applicaster](https://www.applicaster.com/) mobile and TV app builder platform.
 
 ## Project Summary
 

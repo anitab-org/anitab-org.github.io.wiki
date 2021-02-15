@@ -2,8 +2,6 @@
 
 Mentorship System was founded by Isabel Costa as an original project for Systers Open Source for a project submitted to [Google Summer of Code 2018](https://summerofcode.withgoogle.com/archive/2018/projects/6592097335377920/).
 
-**TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO**
-
 ## Project Summary
 
 Mentorship System is an application that matches women in tech to mentor each other, on career development, through 1:1 relations during a certain period of time. There is a backend written with Python and an Android application of this system written in Kotlin.
@@ -20,11 +18,14 @@ Mentorship System is an application that matches women in tech to mentor each ot
 
 ## Project ideas
 
+The idea for this GSoC edition is to release the MVP of this app to the community. So we won't need to add big new features unless it is critical for the app's usage.
+
 ### Backend + Frontend (full features)
 
 | Idea      | Description | 
 | --------- | --------------------- | 
-| Approve sign ups | Limit users that can actually access the app, allow admins to select who registers, to eventually limit the users for a BETA release | 
+| Approve sign-ups | Limit users that can actually access the app, allow admins to select who registers, to eventually limit the users for a BETA release | 
+| Deactivate accounts | Ability for a user to shut down an account, removing any sensitive data, while still keeping data integrity. This is very important if a user wishes to be removed from the app. |
 | Report violations | Report Member violations of Code of Conduct | 
 | Third-party apps authentication (OAuth) | Authenticate using Slack, Facebook, Twitter, Google+, etc |
 | Notifications | Define settings configuration for types and frequency of notifications the user receives / Different types of notifications: Push Notifications; Email and in-app notifications screen; |
@@ -50,10 +51,10 @@ Mentorship System is an application that matches women in tech to mentor each ot
 
 | Idea      | Description | Difficulty | 
 | --------- | --------------------- | --------- |
-| Tutorial | A tutorial screen, explaining what a user can do in the app, in its first login in the app would be helpful | Hard |
-| Search filter?! | Search filter by skills, interests, name | Hard |
-| Accessibility audit | Audit the app for accessibility, report points of improvement, implement improvements, ... | |
 | Implement redesign of the app | Implement redesign of the app to have a consistent design across screens and follow AnitaB.org branding styles | |
+| Tutorial | A tutorial screen, explaining what a user can do in the app, in its first login in the app would be helpful | Hard |
+| Search filter | Search filter by skills, interests, name | Hard |
+| Accessibility audit | Audit the app for accessibility, report points of improvement, implement improvements, ... | |
 | Add more UI tests | Add tests and increase test coverage | |
 | Add icons for users’ social media | If the user has a linkedin link, show off the icon with the username and forward the current user to it profile on the browser. | | 
 | Audit and Improve UX/UI | | |

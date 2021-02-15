@@ -66,11 +66,11 @@ The idea for this GSoC edition is to release the MVP of this app to the communit
 ## Development Environment
 
 **CMS**
-* Technologies Used: Kotlin 
+* Technologies Used: React JS, TypeScript 
 * Difficulty: Novice to Intermediate
 
 **Backend**
-* Technologies Used: HTML, CSS, Python
+* Technologies Used: Python
 * Difficulty: Novice to Intermediate
 
 ## Communicate with Us on Zulip!

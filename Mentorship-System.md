@@ -45,16 +45,14 @@ The idea for this GSoC edition is to release the MVP of this app to the communit
 
 ### Frontend Only
 
-| Idea      | Description | Difficulty | 
-| --------- | --------------------- | --------- |
-| Implement redesign of the app | Implement redesign of the app to have a consistent design across screens and follow AnitaB.org branding styles | |
-| Tutorial | A tutorial screen, explaining what a user can do in the app, in its first login in the app would be helpful | Hard |
-| Search filter | Search filter by skills, interests, name | Hard |
-| Accessibility audit | Audit the app for accessibility, report points of improvement, implement improvements, ... | |
-| Add more UI tests | Add tests and increase test coverage | |
-| Add icons for users’ social media | If the user has a linkedin link, show off the icon with the username and forward the current user to it profile on the browser. | | 
-| Audit and Improve UX/UI | | |
-| Offline support | | |
+| Idea      | Description | 
+| --------- | --------------------- |
+| Implement redesign of the app | Implement redesign of the app to have a consistent design across screens and follow AnitaB.org branding styles |
+| Tutorial | A tutorial screen, explaining what a user can do in the app, in its first login in the app would be helpful |
+| Search filter | Search filter by skills, interests, name |
+| Add more UI tests | Add tests and increase test coverage |
+| Add icons for users’ social media | If the user has a linkedin link, show off the icon with the username and forward the current user to it profile on the browser. |
+| Offline support | |
 
 ## Development Environment
 

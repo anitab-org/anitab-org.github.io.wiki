@@ -25,8 +25,8 @@
 - CMS is available here https://anitab-org.github.io/stem-diverse-tv-cms/
 
 ## Repo Links
-- [STEM Diverse TV Backend](https://github.com/anitab-org/mentorship-backend)
-- [STEM Diverse TV CMS](https://github.com/anitab-org/mentorship-android)
+- [STEM Diverse TV Backend](https://github.com/anitab-org/stem-diverse-tv)
+- [STEM Diverse TV CMS](https://github.com/anitab-org/stem-diverse-tv-cms)
 
 ## Project ideas
 

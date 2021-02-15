@@ -30,10 +30,6 @@ The idea for this GSoC edition is to release the MVP of this app to the communit
 | Third-party apps authentication (OAuth) | Authenticate using Slack, Facebook, Twitter, Google+, etc |
 | Notifications | Define settings configuration for types and frequency of notifications the user receives / Different types of notifications: Push Notifications; Email and in-app notifications screen; |
 | Meetings scheduling | Create Meetings between members or two users in a relation. Possibly integration with Google Calendar |
-| Shared resources | A mentor can share resources such as links to websites, pdfs, google docs. There can be a screen dedicated to these items |
-| Gamification feedback | When a mentor or mentee reach an achievement together, being an item from a checklist, they can receive feedback in the form of points, or just congratulation messages |
-| Mentorship Agreements from One Mentor to Many Mentees | A mentor can mentor many mentee’s on one topic, at the same time… Group Mentoring (to be discussed: the initial idea is for the mentor to focus on one mentee only instead of sharing attention with many mentees) |
-| Mentor and Mentee recommendation | Users can be recommended to each other according to their interests, skills, availability to mentor and be mentored |
 | Option to share more of less details depending on members | A user can share certain details of the profile only with current/past mentors/mentees, such as contact email?! |
 | Differentiate mentor’s feedback on tasks | Have a special mark from mentor, like a reaction or seal of approval |
 

@@ -52,7 +52,6 @@ The idea for this GSoC edition is to release the MVP of this app to the communit
 | Search filter | Search filter by skills, interests, name |
 | Add more UI tests | Add tests and increase test coverage |
 | Add icons for users’ social media | If the user has a linkedin link, show off the icon with the username and forward the current user to it profile on the browser. |
-| Offline support | |
 
 ## Development Environment
 

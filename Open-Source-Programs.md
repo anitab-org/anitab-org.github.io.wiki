@@ -1,0 +1,52 @@
+## Origin
+
+Open Source Programs ...
+
+## Project Summary
+
+Open Source Programs (OSP), an application to process and manage smaller 4-week or full-day programs to contribute to open source projects. An example of our programs is Open Source Hack. Also similar to GSoC, Outreachy, or RGSoC.
+
+## Status
+
+- Web app at ...
+
+- Backend API is available at ...
+
+## Repo Links
+- [Open Source Programs (Backend)](https://github.com/anitab-org/open-source-programs-backend)
+- [Open Source Programs (Web)](https://github.com/anitab-org/open-source-programs-web)
+
+## Project ideas
+
+### Backend + Frontend (full features)
+
+| Idea      | Description | 
+| --------- | --------------------- | 
+| Notifications | Email notifications... On deadlines... on acceptance... on rejections | 
+
+### Backend Only
+
+| Idea      | Description | Difficulty | 
+| --------- | ----------- | --------- |
+| --- | --- | --- |
+
+
+### Frontend Only
+
+| Idea      | Description | 
+| --------- | ----------- |
+| ... | ... |
+
+## Development Environment
+
+**Backend Development Environment**
+* Technologies Used: Django, Python 
+* Difficulty: Novice to Intermediate
+
+**Web Development Environment**
+* Technologies Used: HTML, CSS, React, JavaScript
+* Difficulty: Novice to Intermediate
+
+## Communicate with Us on Zulip!
+
+If you have an idea of how to improve Open Source Programs, drop us a message on the [#open-source-progs stream](https://anitab-org.zulipchat.com/#narrow/stream/237907-open-source-progs) to discuss it :)

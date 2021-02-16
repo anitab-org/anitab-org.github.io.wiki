@@ -1,6 +1,6 @@
 ## Origin
 
-Bridge In Tech (BIT) was founded by Maya Treacy as an original project for AnitaB.org Open Source for a project submitted to [Google Summer of Code 2020](https://summerofcode.withgoogle.com/archive/2020/projects/4686682311360512/).
+Bridge In Tech (BIT) was founded by [Maya Treacy](https://github.com/mtreacy002) as an original project for AnitaB.org Open Source for a project submitted to [Google Summer of Code 2020](https://summerofcode.withgoogle.com/archive/2020/projects/4686682311360512/).
 
 ## Project Summary
 

@@ -1,6 +1,6 @@
 ## Origin
 
-Mentorship System was founded by Isabel Costa as an original project for Systers Open Source for a project submitted to [Google Summer of Code 2018](https://summerofcode.withgoogle.com/archive/2018/projects/6592097335377920/).
+Mentorship System was founded by [Isabel Costa](https://github.com/isabelcosta) as an original project for Systers Open Source for a project submitted to [Google Summer of Code 2018](https://summerofcode.withgoogle.com/archive/2018/projects/6592097335377920/).
 
 ## Project Summary
 

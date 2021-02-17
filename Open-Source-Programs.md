@@ -27,6 +27,7 @@ Open Source Programs (OSP), an application to process and manage smaller 4-week 
 | Create View for Review | Add review process to analyze the applicants, i.e., filtering by activity on Zulip & GitHub, view engagement from the start date to end date, filtering by minimum interactions in a given time, filtering by most to least engagement (selecting the header to sort by most to least or least to most) |
 | Grid view of applicants | Way to see applicants statistics (from Zulip, GitHub, etc...) |
 | Notifications | Email notifications... On deadlines... on acceptance... on rejections |
+| Customize submission states | Editing states within admin view, i.e., add the ability for an admin to create another state within the platform |
 
 ### Backend Only
 

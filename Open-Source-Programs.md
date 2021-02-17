@@ -1,6 +1,6 @@
 ## Origin
 
-Open Source Programs ...
+Open Source Programs was an idea originated by us, to help admins process open source programs mentors and participants applications.
 
 ## Project Summary
 
@@ -33,7 +33,7 @@ Open Source Programs (OSP), an application to process and manage smaller 4-week 
 
 | Idea      | Description | 
 | --------- | ----------- |
-| Make developer-friendly | Clean up the broken dependencies, simplify development setup, ... |
+| Make project developer-friendly | Clean up the broken dependencies, simplify development setup, ... |
 
 
 ### Frontend Only

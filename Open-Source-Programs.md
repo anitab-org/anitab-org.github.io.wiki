@@ -31,9 +31,9 @@ Open Source Programs (OSP), an application to process and manage smaller 4-week 
 
 ### Backend Only
 
-| Idea      | Description | Difficulty | 
-| --------- | ----------- | --------- |
-| ... | ... | ... |
+| Idea      | Description | 
+| --------- | ----------- |
+| Make developer-friendly | Clean up the broken dependencies, simplify development setup, ... |
 
 
 ### Frontend Only

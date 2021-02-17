@@ -41,7 +41,7 @@ Open Source Programs (OSP), an application to process and manage smaller 4-week 
 | Idea      | Description | 
 | --------- | ----------- |
 | Add clear header columns to submissions results view | ... |
-| ... | ... |
+| Add help text to search by user type box | ... |
 
 ## Development Environment
 

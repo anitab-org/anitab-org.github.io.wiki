@@ -34,6 +34,7 @@ Open Source Programs (OSP), an application to process and manage smaller 4-week 
 | Idea      | Description | 
 | --------- | ----------- |
 | Make project developer-friendly | Clean up the broken dependencies, simplify development setup, ... |
+| Pagination | Add Pagination to API |
 
 
 ### Frontend Only

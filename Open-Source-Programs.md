@@ -26,7 +26,7 @@ Open Source Programs (OSP), an application to process and manage smaller 4-week 
 | Admin Invitations/Removal | Inviting members to become admins in the platform |
 | Integrate GitHub Stats | Showing GitHub statistics of the applicants |
 | Add test coverage | Add tests and increase test coverage to 70% |
-| Create View for Review | Add review process to analyze the applicants, i.e., filtering by activity on Zulip & GitHub, view engagement from the start date to end date, filtering by minimum interactions in given time for GitHub and Zulip |
+| Create View for Review | Add review process to analyze the applicants, i.e., filtering by activity on Zulip & GitHub, view engagement from the start date to end date, filtering by minimum interactions in given time, filtering by most to least engagement (selecting the header to sort by most to least or least to most) |
 | Grid view of applicants | Way to see applicants statistics (from Zulip, GitHub, etc...) |
 
 ### Backend Only

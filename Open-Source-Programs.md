@@ -27,6 +27,7 @@ Open Source Programs (OSP), an application to process and manage smaller 4-week 
 | GitHub Stats | Showing GitHub statistics of the applicants |
 | Add test coverage | Add tests and increase test coverage to 70% |
 | Review Process | Add review process to analyze the applicants |
+| Grid view of applicants | Way to see applicants statistics (from Zulip, GitHub, etc...) |
 
 ### Backend Only
 
@@ -39,7 +40,7 @@ Open Source Programs (OSP), an application to process and manage smaller 4-week 
 
 | Idea      | Description | 
 | --------- | ----------- |
-| ... | ... |
+| ... | ... | ... |
 
 ## Development Environment
 

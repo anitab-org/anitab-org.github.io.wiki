@@ -26,6 +26,7 @@ Open Source Programs (OSP), an application to process and manage smaller 4-week 
 | Admin Invitations/Removal | Inviting members to become admins in the platform |
 | GitHub Stats | Showing GitHub statistics of the applicants |
 | Add test coverage | Add tests and increase test coverage to 70% |
+| Review Process | Add review process to analyze the applicants |
 
 ### Backend Only
 

@@ -47,7 +47,6 @@ The idea for this GSoC edition is to release the MVP of this app to the communit
 
 | Idea      | Description | 
 | --------- | --------------------- |
-| Implement redesign of the app | Implement redesign of the app to have a consistent design across screens and follow AnitaB.org branding styles |
 | Tutorial | A tutorial screen, explaining what a user can do in the app, in its first login in the app would be helpful |
 | Search filter | Search filter by skills, interests, name |
 | Add more UI tests | Add tests and increase test coverage |

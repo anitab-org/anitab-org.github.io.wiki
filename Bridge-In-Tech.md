@@ -34,12 +34,15 @@ Bridge In Tech is an application that allows industries/companies, mentors, and 
 | ... | ... | ... |
 
 ### Backend Only
+
 | Idea | Description | Difficulty |
 | ---- | ----------- | ---------- |
 | Mentorship System and BridgeInTech code integration | Ensure BridgeInTech and Mentorship System can be fully integrated by applying BridgeInTech's Mentorship System related code base on the Mentorship System repository without breaking the existing features on both applications. | Medium |
+| Add another representative to organization | Allow an Organization representative to add another user to become the organization representative to help manage programs | Medium |
 | ... |	... | ... |
 
 ### Frontend Only
+
 | Idea | Description |
 | ---- | ----------- |
 | User's portfolio page | Allow user to view a porfolio page (their own and other's) and see an overview of their/other's activities in BIT (programs involved, feedback from mentors/mentees, etc). |

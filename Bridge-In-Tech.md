@@ -9,7 +9,6 @@ Bridge In Tech is an application that allows industries/companies, mentors, and 
 ## Status
 
 - Web app at https://bridge-in-tech-web-heroku.herokuapp.com/
-
 - Backend API at https://bridgeintech-bit-heroku-psql.herokuapp.com/
 
 ## Repo Links
@@ -46,7 +45,6 @@ Bridge In Tech is an application that allows industries/companies, mentors, and 
 | Idea | Description |
 | ---- | ----------- |
 | User's portfolio page | Allow user to view a porfolio page (their own and other's) and see an overview of their/other's activities in BIT (programs involved, feedback from mentors/mentees, etc). |
-| Implement redesign of the app | Implement redesign of the app to have a consistent design across screens and follow AnitaB.org branding styles |
 | Organization Dashboard | Allow user who is a representative of an organization see an overview of the activities relevant to the programs their organization is offering. |
 | Program's progress page | Allow user to see the progress of the program (ratio to completion, task/s status, etc) |
 | ... | ... |

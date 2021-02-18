@@ -47,7 +47,7 @@ The idea for this GSoC edition is to release the MVP of this app to the communit
 
 | Idea      | Description | Difficulty | 
 | --------- | ----------- | --------- |
-| feed of feeds | given is category id and client apps required `feed` of `feed/section/{id}` for given category in ATOM format  | medium | 
+| feed of feeds | given is category id and client apps required `feed` of `feed/section/{id}` for given category in ATOM format  | easy | 
 | persistent database and db migration | for already filled database, data should be saved regardless of redeploy | medium | 
 
 

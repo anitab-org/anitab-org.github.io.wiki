@@ -42,7 +42,6 @@ The idea for this GSoC edition is to release the MVP of this app to the communit
 | search by author name | As a user in video edit mode I want to search by author name if author exists I want to select or add new if not exists, so new or existing author can be easily assigned to video. Bear in mind single video can have multiple authors. |
 | machine learning video discovery | Machine learning algorithm, which learn about diversity and propose to add them to STEM diverse TV |
 | other videos sources | possibly proposition of diverse movies and tv shows trailers, investigate vimeo, etc. |
-| ----------------  |  --------------------- |
 
 ### Backend Only
 

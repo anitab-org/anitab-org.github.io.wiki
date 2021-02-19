@@ -45,7 +45,7 @@ The idea for this GSoC edition is to release the MVP of this app to the communit
 | Forgotten password | Ability to reset password by email, address | 
 | Change password | Ability to change password | 
 | 2FA | Implementing 2 factor authentication | 
-| Admin right | People should be granted admin rights in order to change content | 
+| Admin rights | People should be granted admin rights in order to change content | 
 
 ### Backend Only
 

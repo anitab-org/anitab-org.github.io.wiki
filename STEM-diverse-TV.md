@@ -11,12 +11,12 @@
 ### Frontend is made in Applicaster App Builder and those are made by Anna
 - **Android** - early access in play store, should be replaced by MP4 streams. UI need tweaks.
 - **iOS** - waiting for feed of feeds, UI use Android template.
-- **Apple TV** - waiting for MP4 streaming, UI not defined yet.
-- **Android TV** - waiting for MP4 streaming, UI not defined yet, will use Apple TV template.
-- **Amazon Fire** - waiting for MP4 streaming, UI not defined yet, will use Apple TV template.
-- **Samsung smart TV** - waiting for MP4 streaming, UI not defined yet, will use Apple TV template.
-- **LG Smart TV** - waiting for MP4 streaming, UI not defined yet, will use Apple TV template.
-- **Roku TV** - waiting for MP4 streaming, UI not defined yet, will use Apple TV template.
+- **Apple TV** - waiting for feed of feeds, UI not defined yet.
+- **Android TV** - waiting for feed of feeds, UI not defined yet, will use Apple TV template.
+- **Amazon Fire** - waiting for feed of feeds, UI not defined yet, will use Apple TV template.
+- **Samsung smart TV** - waiting for feed of feeds, UI not defined yet, will use Apple TV template.
+- **LG Smart TV** - waiting for feed of feeds, UI not defined yet, will use Apple TV template.
+- **Roku TV** - waiting for feed of feeds, UI not defined yet, will use Apple TV template.
 
 ### Backend:
 - Backend API is available at https://stem-diverse-tv.herokuapp.com/

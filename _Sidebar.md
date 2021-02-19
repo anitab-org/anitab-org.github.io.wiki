@@ -11,9 +11,8 @@
   * [Design Contributions](Design-Contributions)
 * [Testing]
   * [Latests develop branch](https://github.com/anitab-org/anitab-org.github.io/wiki/Testing-version-for-current-develop-branch)
-* **GSoC 2020**
-  * [About GSoC 2020](https://github.com/anitab-org/anitab-org.github.io/wiki/GSoC-2020)
-  * [GSoC 2020 Student Instructions](https://github.com/anitab-org/anitab-org.github.io/wiki/GSoC-2020-Student-Instructions)
+* **GSoC 2021**
+  * [About GSoC 2021](https://github.com/anitab-org/anitab-org.github.io/wiki/GSoC-2021)
 * **Projects**
   * [Mentorship System](Mentorship-System)
   * [Portal](https://github.com/anitab-org/anitab-org.github.io/wiki/Portal)

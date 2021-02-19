@@ -10,7 +10,7 @@
 
 ### Frontend is made in Applicaster App Builder and those are made by Anna
 - **Android** - early access in play store, should be replaced by MP4 streams. UI need tweaks.
-- **iOS** - waiting for MP4 streaming, UI use Android template.
+- **iOS** - waiting for feed of feeds, UI use Android template.
 - **Apple TV** - waiting for MP4 streaming, UI not defined yet.
 - **Android TV** - waiting for MP4 streaming, UI not defined yet, will use Apple TV template.
 - **Amazon Fire** - waiting for MP4 streaming, UI not defined yet, will use Apple TV template.
@@ -46,6 +46,7 @@ The idea for this GSoC edition is to release the MVP of this app to the communit
 | Change password | Ability to change password | 
 | 2FA | Implementing 2 factor authentication | 
 | Admin rights | People should be granted admin rights in order to change content | 
+| API Token | Ability to create API token, so apps do not use personal token and our `GET` endpoint can be authenticated |
 
 ### Backend Only
 

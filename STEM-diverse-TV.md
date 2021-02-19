@@ -4,7 +4,7 @@
 
 ## Project Summary
 
-**STEM diverse TV** is a project which gather and provide inspiring, motivating, informative, educational and supportive videos about diversity in STEM. This is the backend of the project.
+**STEM diverse TV** is a project which gather and provide inspiring, motivating, informative, educational and supportive videos about diversity in STEM. Currently we develop backend and CMS projects.
 
 ## Status
 

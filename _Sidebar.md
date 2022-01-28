@@ -13,6 +13,8 @@
   * [Latests develop branch](https://github.com/anitab-org/anitab-org.github.io/wiki/Testing-version-for-current-develop-branch)
 * **GSoC 2021**
   * [About GSoC 2021](https://github.com/anitab-org/anitab-org.github.io/wiki/GSoC-2021)
+* **GSoC 2022**
+  * [About GSoC 2021](https://github.com/anitab-org/anitab-org.github.io/wiki/GSoC-2022)
 * **Projects**
   * [Mentorship System](Mentorship-System)
   * [Portal](https://github.com/anitab-org/anitab-org.github.io/wiki/Portal)

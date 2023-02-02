@@ -16,6 +16,9 @@
 * **GSoC 2022**
   * [About GSoC 2022](https://github.com/anitab-org/anitab-org.github.io/wiki/GSoC-2022)
   * [Tips for GSoC Proposal](https://github.com/anitab-org/anitab-org.github.io/wiki/Tips-to-write-a-successful-GSoC-proposal)
+* **GSoC 2023**
+  * [About GSoC 2023](https://github.com/anitab-org/anitab-org.github.io/wiki/GSoC-2023)
+  * [Tips for GSoC Proposal](https://github.com/anitab-org/anitab-org.github.io/wiki/Tips-to-write-a-successful-GSoC-proposal)
 * **Projects**
   * [Mentorship System](Mentorship-System)
   * [Portal](https://github.com/anitab-org/anitab-org.github.io/wiki/Portal)
